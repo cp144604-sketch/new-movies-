@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://new-movies-1.ai.studio/sitemap.xml
+Sitemap: https://new-movies-tkc7.vercel.app/sitemap.xml
