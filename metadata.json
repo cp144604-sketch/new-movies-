@@ -1,0 +1,6 @@
+{
+  "name": "New Movies",
+  "description": "New Movies — Curated dark-cinema streaming platform for blockbusters, series, and trending films.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
